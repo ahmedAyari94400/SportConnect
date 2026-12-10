@@ -195,6 +195,36 @@ input[type="submit"] {
     color: var(--blanc);
 }
 
+fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    margin: 0 0 16px;
+    padding: 12px;
+}
+
+legend {
+    font-weight: 600;
+    padding: 0 6px;
+}
+
+.choix {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.choix input[type="radio"] {
+    width: auto;
+    margin: 0;
+}
+
 /* Mobile */
 @media (max-width: 600px) {
     .entete {

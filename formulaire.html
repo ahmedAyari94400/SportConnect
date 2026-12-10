@@ -4,25 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <header class="entete">
         <a href="index.html" class="logo">Sport<span>Connect</span></a>
-        <nav class="menu">
-            <a href="#comment">Comment ça marche</a>
-            <a href="#sports">Sports</a>
-            <a href="formulaire.html" class="bouton">S'inscrire</a>
-            <a href="connexion.html" class="bouton">Se connecter</a>
-        </nav>
+        
     </header>
+
+    <form action="#" method="post">
+    <label for="prenom">Prénom</label>
+    <input type="text" id="prenom" name="prenom" required>
+
+    <label for="nom">Nom</label>
+    <input type="text" id="nom" name="nom" required>
+
+    <fieldset>
+        <legend>Sexe</legend>
+        <label class="choix">
+            <input type="radio" name="sexe" value="femme" required> Femme
+        </label>
+        <label class="choix">
+            <input type="radio" name="sexe" value="homme"> Homme
+        </label>
+        
+    </fieldset>
+
+    <label for="age">Âge</label>
+    <input type="number" id="age" name="age" min="16" max="99" required>
+
+    <label for="id">Identifiant</label>
+    <input type="text" id="id" name="id" required>
     
-    <form>
-                <label for="prenom">Prénom</label>
-                <input type="text" id="prenom" name="prenom">
-                <label for="nom">Nom</label>
-                <input type="text" id="nom" name="nom">
-                <input type="submit" value="S'incrire">
-            </form>
+    <label for="mdp">Mot de passe</label>
+    <input type="text" id="mdp" name="mdp" required>
+    <br><br>
+    <input type="submit" value="S'inscrire">
+</form>
 </body>
 </html>
