@@ -136,6 +136,7 @@ body {
     justify-content: center;
     gap: 12px;
     margin-top: 24px;
+    
 }
 
 .badge {
@@ -143,6 +144,7 @@ body {
     border-radius: 999px;
     color: var(--blanc);
     font-weight: 600;
+    text-decoration: none; 
 }
 
 .course { background-color: #22C55E; }
